@@ -1,0 +1,63 @@
+**Introduction**
+Developing a successful Android app involves more than just coding. It requires thoughtful planning, a clear understanding of the business problem, and the right infrastructure for local and cloud use. In this blog, I will share my perspective on building Budget Bites, a budget-friendly meal planning app for families, and explore the requirements needed to develop such an app within the modern app ecosystem.
+
+**Understanding the Business Problem**
+Budget Bites was born from a real-world challenge: families struggling with rising grocery costs and limited time to plan meals. Many existing apps offer recipes, but they don’t help users collaborate, reduce food waste, or work within a budget. Solving this problem required:
+•	Defining the core user: busy families
+•	Identifying their needs: easy meal planning, grocery budgeting, and ingredient tracking
+•	Creating an experience that supports collaboration and convenience
+Understanding the business problem helped shape Budget Bites’ features and ensured that every component served a meaningful purpose.
+
+Local vs. Cloud-Based App Development
+When planning the app's infrastructure, I considered both local and cloud-based deployment options. For local use, Budget Bites will store data using SQLite and SharedPreferences, allowing offline access to meals, grocery lists, and pantry items.
+For future scalability, a cloud-ready architecture is ideal. Following guidance from TechBeacon (2020), here are five cloud-preparation steps applied to Budget Bites:
+Step 1: Understand the App's Cloud Requirements
+•	Collaboration: Shared access across devices
+•	Real-time updates: Sync grocery lists and meals in real-time
+•	Security and authentication: Firebase Authentication for user login
+Step 2: Design for Modularity
+•	Separate features (e.g., Meal Planning, Grocery List, Pantry Tracking) into independent modules that can scale individually.
+Step 3: Choose Scalable Data Storage
+•	While development uses SQLite, future cloud upgrades will use Firebase Realtime Database for syncing across family accounts.
+Step 4: Use APIs for Flexibility
+•	RESTful APIs will allow integration of grocery APIs or barcode scanning to enhance user experience.
+Step 5: Prepare for Monitoring and Updates
+•	GitHub Actions and Firebase tools will be used to automate testing, error tracking, and deployment.
+Reference: TechBeacon. (2020). 5 steps to building cloud-ready application architecture. Retrieved from https://techbeacon.com/enterprise-it/5-steps-building-cloud-ready-application-architecture
+
+Requirements for App Development
+To successfully develop Budget Bites, here are the technical and design requirements:
+Technical Tools
+•	IDE: Android Studio
+•	Language: Java (with future option for Kotlin)
+•	Version Control: Git + GitHub
+•	Emulator: Android Virtual Device (AVD)
+Feature Requirements
+•	Meal Planning module
+•	Grocery List with check/uncheck feature
+•	Pantry management to avoid duplicate shopping
+•	Budget calculator tied to meal ingredients
+Design Requirements
+•	Material Design principles
+•	Clear navigation using bottom or drawer navigation
+•	Responsive UI that works across different screen sizes
+
+Instructional Setup: VM for Android Studio
+To develop the app in a virtual environment:
+Step-by-Step VM Setup
+1.	Download and Install VirtualBox or VMware
+2.	Install Ubuntu or Windows 10 as Guest OS
+3.	Allocate at least 4GB RAM and 2 CPUs for performance
+4.	Install Android Studio inside the VM
+5.	Enable hardware virtualization (VT-x/AMD-V) in BIOS
+6.	Run AVD Manager and create an emulator for testing
+Reference for VM Setup: How-To Geek. (n.d.). How to install Android Studio on a virtual machine. https://www.howtogeek.com/
+
+Conclusion
+Understanding the app ecosystem, cloud-readiness, and the business problem are essential for developing meaningful, scalable Android apps. Budget Bites reflects this by addressing a relevant problem and planning for future growth using the right tools and infrastructure.
+In the next module, I will expand on UI/UX design, building wireframes, and syncing data using Firebase.
+
+References
+TechBeacon. (2020). 5 steps to building cloud-ready application architecture. https://techbeacon.com/enterprise-it/5-steps-building-cloud-ready-application-architecture
+How-To Geek. (n.d.). How to install Android Studio on a virtual machine. https://www.howtogeek.com/
+Google Developers. (n.d.). Training: Data Storage - SQLite. https://developer.android.com/training/data-storage/sqlite
